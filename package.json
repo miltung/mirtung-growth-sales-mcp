@@ -1,0 +1,36 @@
+{
+  "name": "mirtung-growth-sales-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "5-in-1 MCP Server for GTM, Startup Recruiting, Company Enrichment & E-Commerce Intelligence (YC Startups, ATS Jobs, Website Contacts/TechStack, Shopify Catalogs & Apple App Store) — powered by Mirtung Labs Apify Actors.",
+  "main": "src/index.js",
+  "bin": {
+    "mirtung-growth-sales-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "yc-startups",
+    "y-combinator",
+    "ats-jobs",
+    "greenhouse",
+    "ashby",
+    "lever",
+    "website-enrichment",
+    "tech-stack",
+    "shopify-scraper",
+    "app-store-scraper",
+    "b2b-sales",
+    "gtm"
+  ],
+  "author": "Mirtung Labs",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  }
+}
