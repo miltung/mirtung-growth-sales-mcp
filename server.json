@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.miltung/mirtung-growth-sales-mcp",
+  "title": "Mirtung Growth & Sales Intel MCP",
+  "description": "5-in-1 MCP for website contacts/tech stack, App Store, Shopify, ATS jobs & Y Combinator startups.",
+  "repository": {
+    "url": "https://github.com/miltung/mirtung-growth-sales-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mirtung-growth-sales-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Your Apify API token (free $5/mo credit at console.apify.com/account/integrations).",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
