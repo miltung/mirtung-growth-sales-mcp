@@ -1,0 +1,18 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: []
+    properties:
+      apifyToken:
+        type: string
+        description: "Your Apify API token (free $5/mo credit at https://console.apify.com/account/integrations). Required when invoking tools."
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['src/index.js'],
+      env: config.apifyToken ? { APIFY_TOKEN: config.apifyToken } : {}
+    })
+  exampleConfig:
+    apifyToken: "apify_api_example_token"
