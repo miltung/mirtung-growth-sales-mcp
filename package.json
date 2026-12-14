@@ -7,6 +7,23 @@
   "bin": {
     "mirtung-growth-sales-mcp": "./src/index.js"
   },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miltung/mirtung-growth-sales-mcp.git"
+  },
+  "homepage": "https://glama.ai/mcp/servers/miltung/mirtung-growth-sales-mcp",
+  "bugs": {
+    "url": "https://github.com/miltung/mirtung-growth-sales-mcp/issues"
+  },
   "scripts": {
     "start": "node src/index.js"
   },

@@ -40,7 +40,7 @@ Add this to your `claude_desktop_config.json` or `.cursor/mcp.json`:
   "mcpServers": {
     "mirtung-growth-sales": {
       "command": "npx",
-      "args": ["-y", "github:miltung/mirtung-growth-sales-mcp"],
+      "args": ["-y", "mirtung-growth-sales-mcp"],
       "env": {
         "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN"
       }
