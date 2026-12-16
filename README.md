@@ -1,6 +1,6 @@
 # Mirtung Labs Growth, Startups & E-Commerce MCP Server
 
-[![mirtung-growth-sales-mcp MCP server - quality and maintenance score on Glama](https://glama.ai/mcp/servers/miltung/mirtung-growth-sales-mcp/badges/score.svg)](https://glama.ai/mcp/servers/miltung/mirtung-growth-sales-mcp)
+[![mirtung-growth-sales-mcp MCP server - quality and maintenance score on Glama](https://glama.ai/mcp/servers/miltung/mirtung-growth-sales-mcp/badges/score.svg)](https://glama.ai/mcp/servers/miltung/mirtung-growth-sales-mcp) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/miltung/mirtung-growth-sales-mcp)
 
 **5-in-1 Model Context Protocol (MCP) server** giving Claude Desktop, Cursor, Windsurf, and autonomous GTM agents instant, structured access to **5 ultra-lightweight (256MB) startup, recruiting, company enrichment & e-commerce data engines** powered by [Mirtung Labs on Apify](https://apify.com/mirtung).
 
