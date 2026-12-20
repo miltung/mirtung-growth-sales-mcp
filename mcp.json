@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mirtung-growth-sales": {
+      "command": "npx",
+      "args": ["-y", "mirtung-growth-sales-mcp"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}
