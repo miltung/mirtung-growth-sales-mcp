@@ -26,7 +26,8 @@
     "url": "https://github.com/miltung/mirtung-growth-sales-mcp/issues"
   },
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "test": "node --test"
   },
   "keywords": [
     "mcp",

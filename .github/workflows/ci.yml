@@ -7,46 +7,23 @@ on:
     branches: [main]
 
 jobs:
-  verify:
+  test:
     runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+    strategy:
+      matrix:
+        node-version: [20, 22]
 
-      - name: Setup Node.js
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: ${{ matrix.node-version }}
+          cache: npm
 
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci
 
-      - name: Syntax check
-        run: node --check src/index.js
-
-      - name: Validate JSON configs
-        run: |
-          node -e "JSON.parse(require('fs').readFileSync('package.json','utf8')); JSON.parse(require('fs').readFileSync('glama.json','utf8')); console.log('JSON configs valid');"
-
-      - name: MCP stdio tools/list smoke test
-        run: |
-          node -e "
-            const { spawn } = require('child_process');
-            const proc = spawn(process.execPath, ['src/index.js'], { stdio: ['pipe', 'pipe', 'pipe'] });
-            let buf = '';
-            proc.stdout.on('data', (d) => {
-              buf += d.toString();
-              if (buf.includes('search_yc_startups') && buf.includes('search_apple_app_store')) {
-                console.log('All 5 MCP tools verified via stdio!');
-                proc.kill();
-                process.exit(0);
-              }
-            });
-            proc.stderr.on('data', (d) => process.stderr.write(d));
-            const reqs = [
-              JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2024-11-05', capabilities: {}, clientInfo: { name: 'ci', version: '1.0.0' } } }),
-              JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/list', params: {} })
-            ];
-            proc.stdin.write(reqs.join('\n') + '\n');
-            setTimeout(() => { console.error('Timeout waiting for tools/list'); proc.kill(); process.exit(1); }, 10000);
-          "
+      - name: Run MCP protocol & schema tests
+        run: npm test
