@@ -1,6 +1,6 @@
 {
   "name": "mirtung-growth-sales-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "mcpName": "io.github.miltung/mirtung-growth-sales-mcp",
   "type": "module",
   "description": "5-in-1 MCP Server for GTM, Startup Recruiting, Company Enrichment & E-Commerce Intelligence (YC Startups, ATS Jobs, Website Contacts/TechStack, Shopify Catalogs & Apple App Store) — powered by Mirtung Labs Apify Actors.",
